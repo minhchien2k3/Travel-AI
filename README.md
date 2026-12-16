@@ -69,4 +69,3 @@ Dự án đã được tối ưu hóa để đảm bảo tính ổn định cao 
 - **Payment**: VNPay SDK integration.
 
 ---
-*Phát triển bởi đội ngũ VietTravel AI Team.*
